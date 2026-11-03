@@ -48,10 +48,4 @@ vim.api.nvim_create_autocmd("FileType", {
     end,
 })
 
-vim.api.nvim_create_autocmd("BufEnter", {
-    pattern = "*.slint",
-    callback = function()
-        vim.bo.filetype = "slint"
-    end,
-
-})
+vim.cmd('autocmd BufEnter *.slint :setlocal filetype=slint')
