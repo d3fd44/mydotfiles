@@ -14,3 +14,6 @@ shell-integration = zsh
 app-notifications = false
 
 shell-integration-features = "ssh-terminfo"
+
+font-family = "JetBrains Mono"
+font-family = "DejaVu Sans Mono" # fall back for arabic font
