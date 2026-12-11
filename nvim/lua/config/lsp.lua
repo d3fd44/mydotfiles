@@ -41,9 +41,3 @@ vim.lsp.config['tinymist'] = {
     filetypes = { "typst" },
 }
 vim.lsp.enable('tinymist')
-
-vim.lsp.config['slint-lsp'] = {
-    cmd = { "slint-lsp" },
-    filetypes = { "slint" },
-}
-vim.lsp.enable('slint-lsp')
